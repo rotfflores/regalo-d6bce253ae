@@ -985,7 +985,7 @@ const CONFIG = {
   tema: 'auto',                  // 'auto': de 7:00 a 18:30 se ve de día y el resto de noche (hora de quien lo abre) · 'dia' o 'noche' lo deja fijo. Con videoCasa siempre es de noche
   videoInicio: 'media/fondo-inicio.mp4', // video de fondo de la pantalla de inicio ('' = sin video). Su portada es el .jpg con el mismo nombre
   videoCasa: 'media/fondo-casa.mp4',     // video de fondo detrás de la casita ('' = cielo dibujado con día y noche)
-  fotoPostal: 'media/foto-favorita.webp', // foto que sale en la postal del día 24 ('' = sin foto)
+  fotoPostal: 'media/foto-postal.webp', // foto que sale en la postal (noches 1 y 24) ('' = sin foto)
   marcaPostal: '',                        // firma pequeña al pie de la postal, por ejemplo tu marca ('' = nada)
   abrirTodo: true,                // true = VISTA PREVIA (abre los 24 cajones sin importar la fecha). Pon false para bloquear por fecha.
   modoPrueba: false              // true SOLO para probar: activa ?fecha=2026-12-10T21:00 y ?falla=1
@@ -1097,12 +1097,12 @@ Me encanta quien soy cuando estoy contigo, y me emociona todo lo que nos falta p
     spotify: 'https://open.spotify.com/playlist/5keSyJOZbgKpFvYkZNy1mr',
     portada: { titulo: 'Mi amor' },
     lista: [ // las portadas se cargan directo desde Spotify
-      { titulo: 'El amor de mi vida', artista: 'Los Acosta', portada: 'https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026cafc446f00f56914422996d' },
-      { titulo: 'Tú Naciste Para Mí', artista: 'Industria del Amor', portada: 'https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d44e38e0318d41ebbba0c093' },
-      { titulo: 'Amores Como el Nuestro', artista: 'Jerry Rivera', portada: 'https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0247630f2de67c96c9f34ecf42' },
-      { titulo: 'Todo Me Gusta de Ti', artista: 'Los Caminantes', portada: 'https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b0383be647ab4a6edb068a07' },
-      { titulo: 'Gracias Por Estar Conmigo', artista: 'Conjunto Primavera', portada: 'https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0221f9d007525f660d5246136b' },
-      { titulo: 'Cuenta Conmigo', artista: 'Jerry Rivera', portada: 'https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7ac8301975b4bcf74dd4fdd' }
+      { titulo: 'Quién eres tú', artista: 'José María Napoleón', portada: 'https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02636fe69bfc1ff620253aeb84' },
+      { titulo: 'Ángel de mi vida', artista: 'Enrique Guzmán', portada: 'https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026d4122286dc259984e1573b7' },
+      { titulo: 'Suspicious Minds', artista: 'Elvis Presley', portada: 'https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b26c34d79e4cdaa73672a0b1' },
+      { titulo: 'La incondicional', artista: 'Luis Miguel', portada: 'https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027144526743136029a4d61aca' },
+      { titulo: 'Dime que no', artista: 'Ricardo Arjona', portada: 'https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a883fc5561a8c737baeb8db8' },
+      { titulo: 'La niña enamorada', artista: 'Los Askis', portada: 'https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0238588ef2a7e4d9009147aeb4' }
     ],
     texto: `Estas son canciones que quiero que escuches pensando en nosotros. Guarda la playlist en tu Spotify y ponla cuando me extrañes.` },
 
